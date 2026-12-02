@@ -30,6 +30,7 @@ class BancoLocal{
        senha_salt TEXT NOT NULL,
        senha_interacoes INTERGER NOT NULL,
        senha_alterada_em INTERGER NOT NULL DEFAULT 0,
+       tentativas_invalidas INTERGER NOT NULL DEFAULT 0,
        bloqueado_até TEXT,
        codigo_recuperacao_has TEXT,
        codigo_expira_em TEXT,
